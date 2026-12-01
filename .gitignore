@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Airflow and Astro local runtime
+logs/
+airflow.db
+airflow.db-*
+airflow.cfg
+simple_auth_manager_passwords.json.generated
+unittests.cfg
+airflow-webserver.pid
+webserver_config.py
+
+# Astro local files
+.env
+.env.*
+!.env.example
+.astro/
+
+# Astro-specific generated files
+**/.astro/dbt_metadata.json
+**/.astro/*manifest*.slim.json
+
+# Secrets and credentials
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*
+*secret*
+*password*
+
+# Data files
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# IDE and OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
